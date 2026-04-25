@@ -1,1 +1,1 @@
-Welcome to the novel-maker wiki!
+# World Builder Wiki, Siga para a P1
